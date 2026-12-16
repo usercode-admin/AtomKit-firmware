@@ -5,7 +5,7 @@
   <p><strong>One PCB. One Function. Zero Bloat.</strong></p>
   <p>A collection of standalone, single-purpose ESP-based hardware kits and dedicated firmwares.</p>
 
-  <!-- Badges -->
+    <!-- Badges -->
   <p>
     <a href="https://opensource.org">
       <img src="https://shields.io" alt="License: MIT" />
@@ -14,7 +14,7 @@
     <img src="https://shields.io" alt="Language: C++" />
     <img src="https://shields.io" alt="Hardware: Open Source" />
   </p>
-</div>
+  
 
 ---
 
