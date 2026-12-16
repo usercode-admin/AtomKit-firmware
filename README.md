@@ -1,7 +1,5 @@
 <div align="center">  <img src="./atom.gif" alt="AtomKit Banner" width="600">AtomKit
 
-One PCB. One Function. Zero Bloat.
-
 Modular ESP-Based Hardware & Firmware Ecosystem
 
   <p>
