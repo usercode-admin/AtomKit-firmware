@@ -1,153 +1,133 @@
 <div align="center">  <img src="./atom.gif" alt="AtomKit Banner" width="600">AtomKit
 
-Modular ESP-Based Hardware & Firmware Ecosystem
+One PCB. One Function. Zero Bloat.
+
+Independent ESP-based hardware modules and dedicated firmware.
 
   <p>
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/usercode-admin/AtomKit-firmware?style=for-the-badge&color=blue" alt="License"></a>
-    <img src="https://img.shields.io/badge/Platform-ESP32-orange?style=for-the-badge" alt="Platform">
-    <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge" alt="C++">
-    <img src="https://img.shields.io/badge/Hardware-Open%20Source-success?style=for-the-badge" alt="Open Hardware">
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/usercode-admin/AtomKit-firmware?style=flat-square&color=blue" alt="License"></a>
+    <img src="https://img.shields.io/badge/Platform-ESP-orange?style=flat-square" alt="Platform">
+    <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=flat-square" alt="Language">
+    <img src="https://img.shields.io/badge/Hardware-Open%20Source-success?style=flat-square" alt="Hardware">
   </p>  <p>
     <img src="https://img.shields.io/github/stars/usercode-admin/AtomKit-firmware?style=flat-square" alt="Stars">
-    <img src="https://img.shields.io/github/forks/usercode-admin/AtomKit-firmware?style=flat-square" alt="Forks">
     <img src="https://img.shields.io/github/last-commit/usercode-admin/AtomKit-firmware?style=flat-square" alt="Last Commit">
-  </p>ENGINEERED FOR PRECISION. BUILT FOR MODULARITY.
+  </p></div>---
 
-</div>---
+Overview
 
-01. Introduction
+AtomKit is a collection of independent, single-purpose hardware modules based on ESP microcontrollers.
 
-AtomKit is an open-source hardware and firmware ecosystem focused on modular, single-purpose ESP-based devices.
+Each module is designed as a separate hardware unit, with its own PCB layout, component selection, GPIO allocation, and dedicated firmware.
 
-Designed for embedded systems developers, electronics engineers, security researchers, and hardware enthusiasts, AtomKit provides dedicated hardware architectures paired with purpose-built firmware.
+The project follows a modular approach rather than integrating multiple functions into a single device. Each module is developed independently to keep its hardware and firmware specific to its intended purpose.
 
-Rather than consolidating multiple functionalities into a single monolithic device, AtomKit adopts a One Module — One Function philosophy.
+This approach helps reduce unnecessary hardware and software complexity, minimize peripheral conflicts, improve resource utilization, and maintain compact physical designs.
 
-Each module is independently engineered with its own PCB architecture, peripheral configuration, and optimized C++ firmware.
+AtomKit is an independent hardware project. Its modules are developed around their own requirements and are not based on a specific all-in-one device architecture.
 
-This approach prioritizes:
+Repository Structure
 
-- Hardware modularity and functional isolation.
-- Optimized GPIO allocation and peripheral utilization.
-- RF performance and signal integrity.
-- Compact PCB layouts and efficient power management.
-- Maintainable, independent firmware architectures.
+This repository acts as a central location for the individual AtomKit modules.
 
-02. Repository Architecture
+A module may contain the following files:
 
-AtomKit serves as the central repository for hardware designs, firmware implementations, and technical documentation.
+Directory / File| Description
+"hardware/"| PCB layouts and hardware design files
+"firmware/"| Module-specific C++ source code
+"docs/"| Pinouts, wiring diagrams and technical documentation
+"gerber/"| Manufacturing output files
+"BOM/"| Bill of Materials
+"README.md"| Module-specific documentation
 
-Each module is organized around three primary components:
+Actual directory contents may vary between modules.
 
-Component| Description
-Hardware| Schematics, PCB layouts, Gerber files and BOM
-Firmware| Standalone C++ firmware for supported ESP platforms
-Documentation| Pinouts, wiring diagrams and deployment instructions
+Hardware Design
 
-Supported Development Platforms
+Each module has an independent PCB design based on its functional requirements.
 
-- PlatformIO — Firmware development and project management.
-- Arduino IDE — Compilation and firmware deployment.
-- ESP-IDF — Advanced ESP firmware development.
+Hardware development considers:
 
-03. Core Design Principles
+- GPIO allocation and pin availability.
+- Peripheral compatibility and resource conflicts.
+- PCB dimensions and component placement.
+- Power requirements and consumption.
+- Signal routing and RF considerations where applicable.
+- Interface and connector selection.
 
-Modularity
+The objective is to keep each board as small and straightforward as practical without introducing unnecessary hardware dependencies.
 
-Independent hardware modules with dedicated functionality and well-defined interfaces.
+Firmware
 
-Performance
+Each module has its own firmware implementation, written primarily in C++ for compatible ESP platforms.
 
-Optimized firmware execution, peripheral configuration, and hardware resource utilization.
+Firmware is developed according to the hardware configuration and intended functionality of its corresponding module.
 
-Hardware Isolation
+This keeps the codebase focused and avoids carrying unrelated features, drivers, or dependencies between modules.
 
-Dedicated GPIO assignments and peripheral configurations to minimize resource conflicts.
+Development Environment
 
-Open Engineering
+Depending on the module, development may use:
 
-Accessible hardware designs, firmware source code, and technical documentation.
+- PlatformIO
+- Arduino IDE
+- ESP-IDF
 
-04. Getting Started
+Specific board configurations, libraries, dependencies, and build instructions are documented separately for each module.
 
-Prerequisites
+Getting Started
 
-Before working with AtomKit, ensure you have:
-
-- Git
-- PlatformIO or Arduino IDE
-- Compatible ESP development environment
-- Appropriate USB-to-UART interface
-- Required hardware and development dependencies
-
-Clone Repository
+Clone the repository:
 
 git clone https://github.com/usercode-admin/AtomKit-firmware.git
 cd AtomKit-firmware
 
-Explore Modules
+Navigate to the module you want to work with.
 
-Navigate to the corresponding module directory to access its hardware design, firmware source, and technical documentation.
+Review its documentation before compiling or connecting the hardware.
 
-Build & Deploy
+Build and flash the firmware using the development environment specified by that module.
 
-Firmware compilation and deployment depend on the selected module.
+Design Approach
 
-Refer to the module-specific documentation for build configurations, board definitions, dependencies, and flashing procedures.
+AtomKit follows a few practical design considerations:
 
-05. Development Workflow
+- Single-purpose design: Each module is built for a defined function.
+- Hardware independence: Each module has its own PCB and component configuration.
+- Dedicated firmware: Software is maintained separately for each hardware unit.
+- Resource efficiency: Hardware peripherals and GPIOs are allocated according to actual requirements.
+- Compact layout: PCB dimensions and component placement are considered during development.
 
-AtomKit follows a modular development workflow:
+Disclaimer
 
-1. Hardware architecture and component selection.
-2. Schematic design and PCB layout.
-3. GPIO and peripheral resource allocation.
-4. Firmware implementation in C++.
-5. Hardware validation and functional testing.
-6. Documentation and release preparation.
+This repository is intended for educational purposes, electronics development, embedded systems experimentation, and authorized security research.
 
-06. Security & Responsible Use
+Users are responsible for ensuring that the hardware and firmware are operated in compliance with applicable laws and regulations, particularly those concerning wireless transmission and security testing.
 
-AtomKit is intended for:
+Contributing
 
-- Embedded systems research.
-- Electronics experimentation.
-- Authorized security assessments.
-- RF and wireless communication research.
-- Hardware and firmware development.
+Contributions and technical improvements are welcome.
 
-Certain modules may interact with wireless communication systems or security-sensitive environments.
+You can contribute through:
 
-Users are responsible for complying with applicable laws, regulations, and authorization requirements.
+- PCB design improvements.
+- Firmware corrections and optimizations.
+- Hardware compatibility testing.
+- Documentation updates.
+- Bug reports and feature suggestions.
 
-07. Contributing
+Please open an issue or submit a pull request for proposed changes.
 
-Contributions from the hardware and embedded systems community are welcome.
+License
 
-Areas of contribution include:
+This project is licensed under the MIT License.
 
-- PCB revisions and hardware optimization.
-- Firmware improvements and bug fixes.
-- Peripheral integration.
-- Technical documentation.
-- Compatibility and performance testing.
-
-Submit an issue or pull request to propose improvements.
-
-08. License
-
-AtomKit is distributed under the MIT License.
-
-You are permitted to use, modify, distribute, and incorporate the project into other projects, subject to the terms and conditions of the license.
-
-See ""LICENSE"" (LICENSE) for the complete license text.
+See the "LICENSE" (LICENSE) file for details.
 
 ---
 
 <div align="center">AtomKit
 
-One PCB. One Function. Zero Bloat.
-
-Open Hardware · Embedded Systems · C++
+Independent hardware. Dedicated firmware.
 
 </div>
