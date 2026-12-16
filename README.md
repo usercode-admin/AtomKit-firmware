@@ -1,4 +1,6 @@
 <div align="center">  <img src="./atom.gif" alt="AtomKit Banner" width="600">
+  
+  
   AtomKit
 
 Independent ESP-based hardware modules and dedicated firmware.
