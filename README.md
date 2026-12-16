@@ -1,6 +1,5 @@
-<div align="center">  <img src="./atom.gif" alt="AtomKit Banner" width="600">AtomKit
-
-One PCB. One Function. Zero Bloat.
+<div align="center">  <img src="./atom.gif" alt="AtomKit Banner" width="600">
+  AtomKit
 
 Independent ESP-based hardware modules and dedicated firmware.
 
