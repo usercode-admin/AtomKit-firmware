@@ -5,16 +5,11 @@
   <p><strong>One PCB. One Function. Zero Bloat.</strong></p>
   <p>A collection of standalone, single-purpose ESP-based hardware kits and dedicated firmwares.</p>
 
-    <!-- Badges -->
-  <p>
-    <a href="https://opensource.org">
-      <img src="https://shields.io" alt="License: MIT" />
-    </a>
-    <img src="https://shields.io" alt="Platform: ESP" />
-    <img src="https://shields.io" alt="Language: C++" />
-    <img src="https://shields.io" alt="Hardware: Open Source" />
-  </p>
-  
+  [![License: MIT](https://shields.io)](https://opensource.org)
+  ![Platform: ESP](https://shields.io)
+  ![Language: C++](https://shields.io)
+  ![Hardware: Open Source](https://shields.io)
+</div>
 
 ---
 
@@ -37,7 +32,7 @@ This central repository aggregates all hardware designs and source codes across 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com
-   cd AtomKit
+   cd AtomKit-firmware
    ```
 2. **Navigate to a specific module** folder to access its PCB files and firmware source code.
 3. **Compile & Flash** using PlatformIO or Arduino IDE according to the module's individual instructions.
