@@ -65,8 +65,7 @@ This repository serves as a central hub for individual AtomKit modules. Each mod
 ```text
 module-name/
 ├── hardware/       # PCB layouts and hardware design files
-├── firmware/       # Module-specific C++ source code
-├── docs/           # Pinouts, wiring diagrams, and technical documentation
-├── gerber/         # Manufacturing output files
-├── BOM/            # Bill of Materials
-└── README.md       # Module-specific documentation
+├── gerber         # Manufacturing output files
+├── BOM            # Bill of Materials
+└── firmware/       # Module-specific C++ source code
+
