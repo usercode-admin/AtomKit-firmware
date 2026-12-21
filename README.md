@@ -1,4 +1,4 @@
-<div align="center">  <img src="./atom.gif" alt="AtomKit Banner" width="600">
+<div align="center">  <img src="./0005_13(2).png" alt="AtomKit Banner" width="600">
   
   
   AtomKit
