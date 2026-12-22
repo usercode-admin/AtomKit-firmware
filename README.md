@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/banner.png" alt="AtomKit Banner" width="100%" />
+<img src="./assets/banner_update.png" alt="AtomKit Banner" width="100%" />
 
 # AtomKit
 
