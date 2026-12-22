@@ -60,22 +60,10 @@ Instead of combining multiple radios and peripherals onto one bloated board, eac
 ```text
 AtomKit-firmware/
 ├── assets/                     # Banners, diagrams, and documentation images
-├── BoardPCB_module_IR/         # Infrared module
+├── BoardPCB_module_Name/         # Infrared module
 │   ├── firmware/               # Precompiled binaries / flashing files
 │   ├── pcb/                    # Schematics, PCB layout, Gerber & BOM
 │   └── src/                    # Dedicated C++ firmware source code
-├── BoardPCB_module_RF/         # Sub-GHz RF module
-│   ├── firmware/
-│   ├── pcb/
-│   └── src/
-├── BoardPCB_module_RFID/       # RFID / NFC module
-│   ├── firmware/
-│   ├── pcb/
-│   └── src/
-├── BoardPCB_module_nRF/        # 2.4 GHz nRF24L01+ module
-│   ├── firmware/
-│   ├── pcb/
-│   └── src/
 ├── .gitignore
 ├── LICENSE
 └── README.md
