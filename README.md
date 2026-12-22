@@ -60,7 +60,7 @@ Instead of combining multiple radios and peripherals onto one bloated board, eac
 ```text
 AtomKit-firmware/
 ├── assets/                     # Banners, diagrams, and documentation images
-├── BoardPCB_module_Name/         # Infrared module
+├── BoardPCB_module_Name/       # Name module
 │   ├── firmware/               # Precompiled binaries / flashing files
 │   ├── pcb/                    # Schematics, PCB layout, Gerber & BOM
 │   └── src/                    # Dedicated C++ firmware source code
