@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 <img src="./assets/banner.png" alt="AtomKit Banner" width="100%" />
 
